@@ -2,10 +2,10 @@
 <html>
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>一封情书</title>
+    <title>宝贝老婆，生日快乐</title>
     <link rel="icon" type="image/x-icon" href="https://i.loli.net/2021/06/03/lFg2V4WUcmkB98G.png">
     <meta name="language" content="zh-CN">
-    <meta name="title" content="小孙同学">
+    <meta name="title" content="宝贝老婆，生日快乐">
     <meta name="github" content="https://github.com/sun0225SUN/Awesome-Love-Code">
     <meta name="describe" content="收集不易，您的star是我坚持的动力，同时也欢迎各位PR哦! ">
     <link type="text/css" rel="stylesheet" href="./Love_files/default.css">
@@ -18,7 +18,6 @@
     <script type="text/javascript" src="./Love_files/jscex-async-powerpack.min.js"></script>
     <script type="text/javascript" src="./Love_files/functions.js" charset="utf-8"></script>
     <script type="text/javascript" src="./Love_files/love.js" charset="utf-8"></script>
-
 </head>
 
 <body>
@@ -29,37 +28,35 @@
         <div id="wrap">
             <div id="text">
                 <div id="code">
-                    <span class="say">一定要爱你</span><br><br>
-                    <span class="say">我知道你是一个天真善良温柔的女孩</span><br>
-                    <span class="say">真的希望自己能够配上你</span><br>
-                    <span class="say">如果你能给我机会让我好好的爱你</span><br>
-                    <span class="say">真的只想真心真意对你说</span><br>
+                    <span class="say">宝贝老婆，生日快乐呀。</span><br><br>
+                    <span class="say">这是我陪你过的第一个生日呢，</span><br>
+                    <span class="say">以前的生日，我来不及参与，</span><br>
+                    <span class="say">以后的生日，我可不想错过。</span><br>
+                    <span class="say">鲜花会谢，时光会老，我们也避免不了老去，</span><br>
+                    <span class="say">但我希望老婆可以让我成为陪你一起老去的那个人。</span><br>
+                    <span class="say">我想陪你走过的日子——不是一阵子，是一年又一年。</span><br>
                     <br>
-                    <span class="say">我爱你一定爱到花都开了 鸟儿把歌唱</span><br>
-                    <span class="say">爱到牛郎织女为我们点头</span><br>
-                    <span class="say">爱到花儿绽放鸟儿成群 把我们环绕</span><br>
-                    <span class="say">爱到每道彩虹映出你的美</span><br>
+                    <span class="say">新的一岁，愿老婆笑口常开，</span><br>
+                    <span class="say">愿老婆想要的都如愿，</span><br>
+                    <span class="say">愿老婆身体健康平安顺遂。</span><br>
+                    <span class="say">那些你悄悄许下的愿望，希望今年都能慢慢实现。</span><br>
                     <br>
-                    <span class="say">我爱你一定爱到海枯石烂 永远不后悔</span><br>
-                    <span class="say">爱到来生来世也会说无悔</span><br>
-                    <span class="say">就把这首动听的歌唱给心爱的女孩</span><br>
-                    <span class="say">真的希望你能给我个机会</span><br>
-                    <span class="say">让我去爱你</span><br>
+                    <span class="say">谢谢老婆来到我的世界里。</span><br>
+                    <span class="say">往后的每一个生日，我都想第一个对老婆说：</span><br>
+                    <span class="say">生日快乐。</span><br>
                     <br>
-                    <span class="say"><span class="space"></span> -- 你的，太阳。</span>
+                    <span class="say"><span class="space"></span> -- 永远爱你的老公</span>
                 </div>
             </div>
             <div id="clock-box">
-                <a href="https://sunguoqi.com" target="_blank">星星</a> 和 <a href="https://sunguoqi.com"
-                    target="_blank">月亮</a> 在一起的
+                <a href="javascript:void(0);">我</a> 和 <a href="javascript:void(0);">宝贝老婆</a> 在一起的
                 <div id="clock"></div>
             </div>
             <canvas id="canvas" width="1100" height="680"></canvas>
         </div>
-
     </div>
 
-    <audio preload="auto" autoplay="" id="media" src="love.mp3" autoplay preload loop="loop"></audio>
+    <audio preload="auto" autoplay="" id="media" src="love.mp3" loop="loop"></audio>
 
     <script>
         (function () {
@@ -123,6 +120,10 @@
                 y = e.pageY - offset.top;
                 if (seed.hover(x, y)) {
                     hold = 0;
+                    var audio = document.getElementById('media');
+                    if (audio && audio.paused) {
+                        audio.play().catch(function(){});
+                    }
                     canvas.unbind("click");
                     canvas.unbind("mousemove");
                     canvas.removeClass('hand');
@@ -173,7 +174,6 @@
                 foot.draw();
                 tree.snapshot("p2", 500, 0, 610, 680);
 
-                // 会有闪烁不得意这样做, (＞﹏＜)
                 canvas.parent().css("background", "url(" + tree.toDataURL('image/png') + ")");
                 canvas.css("background", "#ffc0cb");
                 $await(Jscex.Async.sleep(300));
@@ -192,7 +192,8 @@
 
             var textAnimate = eval(Jscex.compile("async", function () {
                 var together = new Date();
-                together.setFullYear(2001, 02, 25);
+                // 修改下方日期为你们在一起的纪念日（注意：月份从0开始，0代表1月，11代表12月）
+                together.setFullYear(2026, 0, 1);
                 together.setHours(0);
                 together.setMinutes(0);
                 together.setSeconds(0);
@@ -220,9 +221,5 @@
             runAsync().start();
         })();
     </script>
-
-
-
 </body>
-
 </html>
